@@ -1,0 +1,6 @@
+{
+  "name": "供应链网络优化WebApp实验室",
+  "description": "面向供应链网络规划与优化决策的交互式实验平台，集网络结构设计、设施选址、物流路径、成本核算、数学建模、仿真推演与智能优化于一体。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
